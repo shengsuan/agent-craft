@@ -138,6 +138,11 @@
       "tags": [
         "software"
       ],
+      "agents": [
+        "claude code",
+        "pi",
+        "codex"
+      ],
       "license": "MIT",
       "verified": true,
       "featured": true,
@@ -182,7 +187,7 @@
         "name": "shengsuanyun",
         "url": "https://www.shengsuanyun.com/"
       },
-      "homepage": "https://www.shengsuanyun.com/",
+      "homepage": "https://github.com/rtk-ai/rtk",
       "repo": "https://github.com/shengsuan/agent-craft",
       "icon": "https://raw.githubusercontent.com/shengsuan/agent-craft/main/assets/shengsuanyun.svg",
       "tags": [
@@ -202,6 +207,8 @@
       },
       "agents": [
         "cline",
+        "claude code",
+        "pi",
         "codex"
       ],
       "codex": {
@@ -232,6 +239,27 @@
         "verify": "rtk gain",
         "note": "install-rtk.js downloads shengsuan/rtk (checksum-verified) to ~/.local/bin, or to RTK_INSTALL_DIR if set. Add that directory to PATH if the script reports it is missing. If PATH already holds a different rtk (e.g. the crates.io project), the script skips the download, so remove or rename it first."
       }
+    },
+    {
+      "id": "fast-jev-turning",
+      "type": "plugin",
+      "name": "任务切换提示器",
+      "tagline": "使用 decision 模型监视任务切换，及时清理无用的历史上下文。",
+      "description": "通过 TypeSafe Jev 服务判断新请求与当前对话历史的相关性。当判定新请求与当前会话“无关”的概率超过阈值时，拦截该请求并提示用户回复数字。支持 SessionStart、Stop、UserPromptSubmit 三个 Claude Code Hook 事件，维护每个会话的空闲/忙状态与去重记录，避免重复判断。",
+      "author": {
+        "name": "shengsuanyun",
+        "url": "https://www.shengsuanyun.com/"
+      },
+      "homepage": "https://github.com/shengsuan/fast-jev-turning",
+      "repo": "https://github.com/shengsuan/fast-jev-turning",
+      "icon": "https://raw.githubusercontent.com/shengsuan/agent-craft/main/assets/shengsuanyun.svg",
+      "tags": [
+        "software"
+      ],
+      "license": "MIT",
+      "agents": [
+        "claude code"
+      ]
     }
   ]
 }
