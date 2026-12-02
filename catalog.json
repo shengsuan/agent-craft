@@ -278,10 +278,13 @@
       "verified": false,
       "featured": false,
       "install": {
-        "command": "npm --prefix mcp/loomloom ci && npm --prefix mcp/loomloom run build",
+        "command": "cline mcp install loomloom --yes -- npx -y loomloom-mcp",
         "args": [
-          "node",
-          "mcp/loomloom/dist/index.js"
+          "loomloom",
+          "--",
+          "npx",
+          "-y",
+          "loomloom-mcp"
         ]
       },
       "license": "Apache-2.0"

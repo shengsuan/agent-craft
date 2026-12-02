@@ -9,6 +9,14 @@ The upstream project ships a Go CLI and no MCP server. This package calls the `l
 - Node.js 20+
 - `loomloom` CLI on PATH (or set `LOOMLOOM_BIN`), logged in with `loomloom login` or a valid API token
 
+## Run
+
+Once published, MCP clients start it with:
+
+```sh
+npx -y loomloom-mcp
+```
+
 ## Build and test
 
 ```sh
