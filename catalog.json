@@ -3,8 +3,8 @@
   "generatedAt": "2026-11-17T11:18:28.359Z",
   "baseUrl": "https://github.com/shengsuan/agent-craft",
   "counts": {
-    "total": 5,
-    "mcps": 1,
+    "total": 7,
+    "mcps": 2,
     "plugins": 3,
     "skills": 1
   },
@@ -260,6 +260,31 @@
       "agents": [
         "claude code"
       ]
+    },
+    {
+      "id": "loomloom",
+      "type": "mcp",
+      "name": "LoomLoom 视频生成 MCP",
+      "tagline": "通过 MCP 调用 LoomLoom：发现模板、校验并预估费用后提交视频生成任务，再下载成片。",
+      "description": "基于 https://github.com/cogfoundry-labs/loomloom CLI 封装的通用 MCP 服务器。提供模板查询、工作簿下载与校验、费用预估、付费提交（需显式 confirm）、运行状态查询和产物下载。Token 仅通过 CLI 登录保存，不作为工具参数传递。",
+      "author": {
+        "name": "coohu"
+      },
+      "repo": "https://github.com/shengsuan/agent-craft",
+      "tags": [
+        "creative",
+        "data"
+      ],
+      "verified": false,
+      "featured": false,
+      "install": {
+        "command": "npm --prefix mcp/loomloom ci && npm --prefix mcp/loomloom run build",
+        "args": [
+          "node",
+          "mcp/loomloom/dist/index.js"
+        ]
+      },
+      "license": "Apache-2.0"
     }
   ]
 }
